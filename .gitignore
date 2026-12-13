@@ -1,0 +1,25 @@
+# Large downloaded PDFs & parsed paper corpora (reproducible via scripts/fetch_arxiv_papers.py)
+data/papers/
+data/bge_top4_cache.json
+
+# Extracted local font binaries
+fonts/
+
+# Logs & caches
+*.log
+__pycache__/
+*.pyc
+.DS_Store
+.ipynb_checkpoints/
+scripts/download_models.sh
+
+# Local-only publishing assets and private run records
+_local/
+blog/
+results/charts/
+results/xhs_slides/
+results/editable/charts*
+results/editable/xhs_slides*
+scripts/plot_xhs_slides.py
+*.pdf
+reference/
